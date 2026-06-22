@@ -5,7 +5,7 @@
   "executa_type": "tool",
   "description": "Exposes a `complete` tool that wraps host sampling/createMessage via reverse-RPC, letting the LLM Demo app run completions through an Executa instead of calling anna.llm.complete directly.",
 
-  "tool_id": "tool-test-llm-via-executa-12345678",
+  "tool_id": "tool-dorajlin-llm-via-executa-2mmjbt6v",
   "type": "python",
   "enabled": true,
 
@@ -18,22 +18,22 @@
       },
       "binary": {
         "type": "binary",
-        "executable_name": "tool-test-llm-via-executa-12345678",
+        "executable_name": "tool-dorajlin-llm-via-executa-2mmjbt6v",
         "supports_protocol": true,
         "binary_urls": {
           "darwin-arm64": {
-            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-test-llm-via-executa-12345678-darwin-arm64.tar.gz",
-            "entrypoint": "tool-test-llm-via-executa-12345678",
+            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-dorajlin-llm-via-executa-2mmjbt6v-darwin-arm64.tar.gz",
+            "entrypoint": "tool-dorajlin-llm-via-executa-2mmjbt6v",
             "format": "tar.gz"
           },
           "darwin-x86_64": {
-            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-test-llm-via-executa-12345678-darwin-x86_64.tar.gz",
-            "entrypoint": "tool-test-llm-via-executa-12345678",
+            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-dorajlin-llm-via-executa-2mmjbt6v-darwin-x86_64.tar.gz",
+            "entrypoint": "tool-dorajlin-llm-via-executa-2mmjbt6v",
             "format": "tar.gz"
           },
           "linux-x86_64": {
-            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-test-llm-via-executa-12345678-linux-x86_64.tar.gz",
-            "entrypoint": "tool-test-llm-via-executa-12345678",
+            "url": "https://github.com/whtcjdtc2007/anna-executa-examples/releases/download/llm-via-executa-v0.1.0/tool-dorajlin-llm-via-executa-2mmjbt6v-linux-x86_64.tar.gz",
+            "entrypoint": "tool-dorajlin-llm-via-executa-2mmjbt6v",
             "format": "tar.gz"
           }
         }

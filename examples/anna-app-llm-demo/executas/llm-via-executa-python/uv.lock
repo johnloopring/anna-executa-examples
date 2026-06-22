@@ -1,5 +1,5 @@
 version = 1
-revision = 1
+revision = 3
 requires-python = ">=3.10"
 
 [[package]]
@@ -8,7 +8,7 @@ version = "0.1.0"
 source = { editable = "../../../../sdk/python" }
 
 [[package]]
-name = "tool-test-llm-via-executa-12345678"
+name = "tool-dorajlin-llm-via-executa-2mmjbt6v"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

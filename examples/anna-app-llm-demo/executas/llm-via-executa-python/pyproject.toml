@@ -1,5 +1,5 @@
 [project]
-name = "tool-test-llm-via-executa-12345678"
+name = "tool-dorajlin-llm-via-executa-2mmjbt6v"
 version = "0.1.0"
 description = "Demo Executa: performs an LLM completion on behalf of the calling app via sampling/createMessage."
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ dependencies = [
 [project.scripts]
 # The script name MUST equal `project.name` (= the minted tool_id),
 # because `anna-app dev` spawns the executa with `uvx <project.name>`.
-"tool-test-llm-via-executa-12345678" = "llm_via_executa_plugin:main"
+"tool-dorajlin-llm-via-executa-2mmjbt6v" = "llm_via_executa_plugin:main"
 
 # When installing from this repo (e.g. `uv tool install .`), resolve
 # `executa-sdk` from the local path instead of PyPI.
